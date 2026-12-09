@@ -110,4 +110,4 @@ node scripts/validate_math.cjs path/to/paper_cn.md --out path/to/work/math-sourc
 
 ## 许可证
 
-当前仓库未附带开源许可证。添加许可证前，其他人不应默认将本项目视为可自由复制、修改或再分发的软件。
+当前仓库使用 Apache-2.0 License 许可证。
