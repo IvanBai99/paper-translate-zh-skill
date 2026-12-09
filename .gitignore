@@ -1,0 +1,30 @@
+# Source papers and generated translations (keep these out of the public repository)
+*.pdf
+*_cn.md
+*_cn.assets/
+
+# PDF extraction and review artifacts
+manifest.json
+inventory.json
+structure_check.json
+math_validation.json
+page_*.txt
+cols_*.txt
+page_*.png
+contact_*.png
+math/
+math-source/
+
+# Local runtimes, dependencies, and caches
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example

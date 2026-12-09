@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文中文全文翻译"
+  short_description: "将学术论文 PDF 完整翻译为结构清晰的中文 Markdown"
+  default_prompt: "请使用 $paper-translate-zh 将这篇学术论文完整翻译为中文 Markdown，保留原文结构、公式编号、图表、算法、参考文献和附录。"
